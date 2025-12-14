@@ -1,0 +1,21 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+}
+
+form input, form button {
+    margin: 5px;
+    padding: 8px;
+}
+
+#customerList {
+    list-style: none;
+    padding: 0;
+}
+
+#customerList li {
+    margin: 10px 0;
+    padding: 10px;
+    border: 1px solid #ccc;
+}
